@@ -10,7 +10,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.vivodezigns.com/" />
   <meta property="og:image" content="https://www.vivodezigns.com/images/completed-living-tv-unit.jpg" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -30 240 222'%3E%3Cpolygon fill='%233B2A1A' points='0,0 83,0 153,105 112,162'/%3E%3Cpolygon fill='%233B2A1A' points='127,0 220,0 173,66'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
@@ -88,7 +89,9 @@
     }
     .nav { display: flex; align-items: center; justify-content: space-between; height: 78px; }
     .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
-    .brand svg { width: 38px; height: auto; }
+    .brand-logo { width: 66px; height: auto; }
+    .footer-logo { background: var(--ivory); border-radius: 50%; width: 72px; height: 72px; display: flex; align-items: center; justify-content: center; }
+    .footer-logo img { width: 54px; height: auto; transform: translateX(4px); }
     .brand-name { font-size: 17px; font-weight: 700; letter-spacing: .2em; color: var(--brown); line-height: 1.1; }
     .brand-tag { font-size: 9.5px; letter-spacing: .32em; color: var(--muted); }
     .nav-links { display: flex; align-items: center; gap: 34px; }
@@ -331,7 +334,7 @@
   <header>
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="Vivo Dezigns home">
-        <svg viewBox="0 0 220 162" aria-hidden="true"><polygon fill="#3B2A1A" points="0,0 83,0 153,105 112,162"/><polygon fill="#3B2A1A" points="127,0 220,0 173,66"/></svg>
+        <img class="brand-logo" src="images/vivo-logo.png" alt="" width="66" height="47" />
         <div>
           <div class="brand-name">VIVO DEZIGNS</div>
           <div class="brand-tag">DESIGNED FOR LIVING</div>
@@ -635,7 +638,7 @@
     <div class="wrap">
       <div class="footer-inner">
         <a class="brand" href="#top" aria-label="Back to top">
-          <svg viewBox="0 0 220 162" aria-hidden="true" style="width:34px"><polygon fill="#F4F1EC" points="0,0 83,0 153,105 112,162"/><polygon fill="#F4F1EC" points="127,0 220,0 173,66"/></svg>
+          <span class="footer-logo"><img src="images/vivo-logo.png" alt="" width="58" height="41" /></span>
           <div>
             <div class="brand-name">VIVO DEZIGNS</div>
             <div class="brand-tag">DESIGNED FOR LIVING</div>
